@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#1b2447"/>
+  <g fill="#fffaf0">
+    <circle cx="40" cy="40" r="3"/><circle cx="110" cy="70" r="2"/><circle cx="330" cy="60" r="3"/><circle cx="260" cy="30" r="2"/><circle cx="370" cy="140" r="2"/><circle cx="30" cy="150" r="2"/>
+  </g>
+  <path d="M0 245 Q100 215 200 240 T400 235 V300 H0Z" fill="#dfeaf7"/>
+  <g stroke="#3d2314" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="120" y="140" width="160" height="112" rx="10" fill="#d8343f"/>
+    <rect x="106" y="112" width="188" height="42" rx="10" fill="#d8343f"/>
+    <rect x="186" y="112" width="28" height="140" fill="#ffc94d"/>
+    <path d="M200 112 C150 40 100 90 200 112 C300 90 250 40 200 112Z" fill="#ffc94d"/>
+  </g>
+  <text x="200" y="285" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="900" fill="#3d2314">Image d'exemple : ton cadeau ici !</text>
+</svg>

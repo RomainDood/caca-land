@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b2447">
+  <title>Atelier cadeau · Caca Land</title>
+  <link rel="icon" href="cadeaux/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/atelier.css">
+</head>
+<body>
+  <main class="atelier">
+    <h1>L’atelier cadeau</h1>
+    <p class="intro">Prépare un cadeau, copie le lien, envoie-le. Il faudra réussir 5 épreuves pour l’ouvrir !</p>
+
+    <form id="formulaire" autocomplete="off">
+      <label>Pour qui ?
+        <input name="pour" maxlength="40" placeholder="Léa">
+      </label>
+      <label>Type de cadeau
+        <select name="type">
+          <option value="message">Un message</option>
+          <option value="image">Une image</option>
+          <option value="lien">Un lien</option>
+        </select>
+      </label>
+      <label data-pour="image lien">Adresse
+        <input name="url" inputmode="url" maxlength="2000" autocapitalize="off" spellcheck="false" placeholder="https://…">
+        <small>Une adresse en https://, ou un fichier du site comme cadeaux/exemple.svg.</small>
+      </label>
+      <label>Message
+        <textarea name="message" rows="3" maxlength="600" placeholder="Joyeux Noël !"></textarea>
+      </label>
+      <label data-pour="image lien">Texte du bouton
+        <input name="bouton" maxlength="40" placeholder="Voir mon cadeau">
+      </label>
+    </form>
+
+    <h2>Aperçu</h2>
+    <div id="apercu" class="apercu"></div>
+
+    <p id="etat" class="etat" role="status"></p>
+    <div class="actions">
+      <button type="button" id="copier" class="bouton bouton-or">Copier le lien</button>
+      <button type="button" id="partager" class="bouton" hidden>Partager</button>
+      <a id="tester" class="bouton bouton-discret" target="_blank" rel="noopener noreferrer">Tester le cadeau directement</a>
+    </div>
+    <textarea id="lien" class="lien" rows="3" readonly aria-label="Lien à envoyer"></textarea>
+
+    <p class="astuce">Autre méthode : ajoute le cadeau dans <code>cadeaux.json</code> et envoie un lien court comme <code>?pour=lea</code>, pour pouvoir changer le cadeau plus tard.</p>
+  </main>
+  <script type="module" src="js/atelier.js"></script>
+</body>
+</html>

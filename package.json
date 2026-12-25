@@ -1,0 +1,13 @@
+{
+  "name": "caca-land",
+  "private": true,
+  "type": "module",
+  "description": "Caca Land de Noël : cinq mini-jeux et un cadeau au bout.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node test/jouer.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.59.1"
+  }
+}

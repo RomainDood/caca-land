@@ -1,0 +1,21 @@
+{
+  "demo-image": {
+    "pour": "Léa",
+    "message": "Joyeux Noël ! Voici ton cadeau, gagné à la sueur de ton front.",
+    "type": "image",
+    "url": "cadeaux/exemple.svg",
+    "bouton": "Ouvrir l'image"
+  },
+  "demo-lien": {
+    "pour": "Tom",
+    "message": "Une petite surprise t'attend derrière ce bouton.",
+    "type": "lien",
+    "url": "https://example.com/",
+    "bouton": "Voir mon cadeau"
+  },
+  "demo-message": {
+    "pour": "Mamie Zoé",
+    "message": "Bon pour un gros câlin et une bûche au chocolat (une vraie, promis).",
+    "type": "message"
+  }
+}
